@@ -10,6 +10,8 @@ appcompat = "1.7.1"
 constraintlayout = "2.2.1"
 netty-android-ver ="4.2.0.Final"
 runtime-ktx = "2.7.1"
+gsyvplayer = "11.3.0"
+gsyvplayer-ex = "11.3.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -21,6 +23,8 @@ androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecyc
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
 #netty-android = {group ="io.netty", name = "netty-all", version.ref = "netty-android-ver"}
+carguo-gsyvideoplayer = { group = "io.github.carguo", name = "gsyvideoplayer", version.ref = "gsyvplayer" }
+carguo-gsyvideoplayer-ex = { group = "io.github.carguo", name = "gsyvideoplayer-ex_so", version.ref = "gsyvplayer-ex" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

@@ -151,11 +151,11 @@ object MulticastUtils {
             val dataPacket = DatagramPacket(data, data.size, hostAddress, PORT)
             if (data != null && data.size > 0) {
                 hostSocket!!.send(dataPacket)
-                i(
-                    "send - $data - ${data.size} - ${hostAddress.toString()} - $PORT - ${
-                        dataPacket.getAddress().isMulticastAddress()
-                    }"
-                )
+//                i(
+//                    "send - $data - ${data.size} - ${hostAddress.toString()} - $PORT - ${
+//                        dataPacket.getAddress().isMulticastAddress()
+//                    }"
+//                )
 //            closeHostMulticastSocket()
             }
         }

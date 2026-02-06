@@ -1,22 +1,27 @@
 package com.k.multicast
 
+//import com.k.multicast.tools.NettyUtils
 import android.content.Context
 import android.content.Intent
 import android.media.projection.MediaProjectionManager
-import android.net.wifi.WifiManager.MulticastLock
 import android.os.Build
 import android.os.Bundle
 import android.util.Log
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import androidx.media3.exoplayer.SimpleExoPlayer
+import androidx.media3.extractor.ExtractorsFactory
+import androidx.media3.extractor.mp4.Mp4Extractor
+import androidx.media3.extractor.ts.H264Reader
 import com.k.multicast.databinding.ActivityMainBinding
-import com.k.multicast.tools.EnhancedNetworkManager
 import com.k.multicast.tools.MulticastUtils
-//import com.k.multicast.tools.NettyUtils
 import com.k.multicast.tools.PermissionUtils
 import com.k.multicast.tools.ScreenBroadcastService
 import com.k.multicast.tools.ScreenBroadcastUtils
 import com.k.multicast.tools.ScreenBroadcastUtils.REQ_MEDIA_PROJECTION_SERVICE
+import com.shuyu.gsyvideoplayer.player.IjkPlayerManager
+import com.shuyu.gsyvideoplayer.player.PlayerFactory
+import tv.danmaku.ijk.media.exo2.Exo2PlayerManager
 
 
 class MainActivity : AppCompatActivity() {
@@ -72,6 +77,10 @@ class MainActivity : AppCompatActivity() {
             MulticastUtils.releaseLock()
             MulticastUtils.stopMulticastReceive()
         }
+//        PlayerFactory.setPlayManager(IjkPlayerManager::class.java)
+        PlayerFactory.setPlayManager(Exo2PlayerManager::class.java)
+        binding.gsyVideoPlayer.setUp("udp://@224.0.3.231:11665", false, "")
+        binding.gsyVideoPlayer.startPlayLogic()
     }
 
 

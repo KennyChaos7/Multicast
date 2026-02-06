@@ -55,4 +55,6 @@ dependencies {
 
 //    implementation(libs.netty.android)
     implementation(libs.androidx.work.runtime.ktx)
+    implementation(libs.carguo.gsyvideoplayer)
+//    implementation(libs.carguo.gsyvideoplayer.ex)
 }
